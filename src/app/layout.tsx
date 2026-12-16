@@ -1,28 +1,28 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, Newsreader, Plus_Jakarta_Sans } from "next/font/google";
+import { Fraunces, IBM_Plex_Mono, Inter } from "next/font/google";
 import "./globals.css";
 
-const newsreader = Newsreader({
+const fraunces = Fraunces({
   subsets: ["latin"],
   style: ["normal", "italic"],
-  variable: "--font-newsreader",
+  variable: "--font-fraunces",
 });
 
-const jakarta = Plus_Jakarta_Sans({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-jakarta",
+  variable: "--font-inter",
 });
 
 const ibmMono = IBM_Plex_Mono({
-  weight: ["400", "500"],
+  weight: ["400", "500", "600"],
   subsets: ["latin"],
   variable: "--font-ibm-mono",
 });
 
 export const metadata: Metadata = {
-  title: "Junaid Iqbal — Executive Monograph & Official Hub",
+  title: "Junaid Iqbal — Data Over Noise | Engro · Salt Ventures · Pakistan & Counting",
   description:
-    "Official executive monograph of Junaid Iqbal: President & CEO-Designate of Engro Corporation, Founder of Salt Ventures & Pakistan & Counting, Former MD of Careem Pakistan and Global Head of Careem Pay.",
+    "Official executive desk & broadcast studio for Junaid Iqbal: President & CEO-Designate of Engro Corporation, Founder of Salt Ventures & Pakistan & Counting, Former MD of Careem Pakistan & Global Head of Careem Pay.",
 };
 
 export default function RootLayout({
@@ -31,9 +31,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${newsreader.variable} ${jakarta.variable} ${ibmMono.variable}`}
+      className={`${fraunces.variable} ${inter.variable} ${ibmMono.variable}`}
     >
-      <body className="font-sans antialiased selection:bg-[#14532d] selection:text-[#faf7f2]">
+      <body className="font-sans antialiased selection:bg-[#047857] selection:text-[#f6f3ec]">
         {children}
       </body>
     </html>
